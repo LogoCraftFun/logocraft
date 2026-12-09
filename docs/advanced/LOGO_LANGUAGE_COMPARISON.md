@@ -26,6 +26,12 @@ is in [Commands](../reference/COMMANDS.md).
 
 ## What's different
 
+### Commands and operations
+
+LogoCraft's help calls every primitive a command. In Logo terms, the ones that output a value
+(SUM, FIRST, LIST, IPUT) are operations; the ones run for what they do (FD, PRINT, MAKE) are
+commands. Procedures you write can be either: one with OUTPUT is an operation.
+
 ### The list goes first
 
 ITEM, FPUT, LPUT and MEMBER? take the list first, then the item. UCB puts the list last.
@@ -71,16 +77,32 @@ For a sum or a call in a list, use LIST.
 
 ### LIST and calls
 
-LIST takes any number of plain values, but only two inputs that are calls. For more, put
-the whole thing in parentheses:
+Lists nest, as in UCB: `[[1 2] 3]` has two items, and its FIRST is `[1 2]`.
+
+LIST itself is different. UCB's LIST takes two inputs; LogoCraft's takes every plain value
+that follows. So a LIST inside a LIST takes the rest of the line:
 
 ```logo
 PRINT LIST 1 2 3                              ; 1 2 3
+PRINT LIST LIST 1 2 3                         ; [1 2 3]
+PRINT LIST (LIST 1 2) 3                       ; [1 2] 3
+```
+
+Parentheses give the inner LIST its own inputs, as in the last line, which gives what UCB's
+`LIST LIST 1 2 3` does.
+
+LIST takes only two inputs that are calls. For more, put the whole thing in parentheses:
+
+```logo
 PRINT LIST SUM 1 2 SUM 3 4                    ; 3 7
 PRINT (LIST SUM 1 2 SUM 3 4 SUM 5 6)          ; 3 7 11
 ```
 
 An optional input given as a call needs parentheses too: `(RANDOM 1 COUNT :L)`.
+
+Lists have value semantics, like Swift arrays: FPUT, LPUT and IPUT output a new list and leave
+the old one as it was. UCB's lists act the same way unless you use its `.SETFIRST`-style
+mutators; its ARRAYs, changed in place by SETITEM, have reference semantics.
 
 ### MAKE
 
@@ -118,8 +140,9 @@ FOR :i [ 1 9 4 ] [ PRINT :i ]     ; 1 5 9: start, end, step
 
 ### Printing
 
-PRINT (PR) is the only way to print. SHOW shows the turtle, as SHOWTURTLE does; there's no
-TYPE.
+PRINT (PR) is the only way to print. As UCB's PRINT does, it leaves off a list's outer
+brackets: `PRINT [a [b c] d]` prints `a [b c] d`. There's no UCB-style SHOW (SHOW shows the
+turtle, as SHOWTURTLE does), and no TYPE.
 
 ### Procedures live in files
 
@@ -183,7 +206,18 @@ The UCB names that LogoCraft does another way say what to use:
 PROP, PROPSET, PROPLIST and PROPREMOVE aren't property lists: they store values on the Logo
 Engine itself, kept until the world closes.
 
-Mapping with FOREACH:
+Mapping without MAP, by recursion (FPUT takes the list first):
+
+```logo
+TO squares :nums
+  IF EMPTY? :nums [ OUTPUT [] ]
+  OUTPUT FPUT (squares BF :nums) (FIRST :nums) * (FIRST :nums)
+END
+
+PRINT squares [1 2 3]        ; 1 4 9
+```
+
+Or by building the list with FOREACH:
 
 ```logo
 MAKE "L []
