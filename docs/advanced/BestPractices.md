@@ -47,7 +47,7 @@ Each engine has its own:
 
 - procedures and variables, so two engines can both have a `main`;
 - event handlers (`/lc list events all` shows every engine's);
-- undo history, clipboard, and PROP values;
+- undo history, clipboard, and property lists (PPROP);
 - chat history, 200 lines: `/lc dumpchat` saves it to a file in `config/logocraft/data`.
 
 `/lc` runs code on the nearest engine. Name an engine with `/lc name engine golf`, then reach
@@ -107,9 +107,9 @@ procedure, and run it again after each LOAD:
   the feature needs.
 - `xCleanup` takes them away again: EVENTREMOVE, MOBREMOVE, BLOCKBREAK.
 
-For a value that should outlast a LOAD, use an engine property: `PROPSET "best 42`, then
-`PROP "best`. Properties belong to the engine, not the code, so LOAD keeps them. They aren't
-saved with the world: they're gone when it closes (`/lc help neologo properties`).
+For a value that should outlast a LOAD, use a property list: `PPROP "game "best 42`, then
+`GPROP "game "best`. Property lists belong to the engine, not the code, so LOAD keeps them.
+They aren't saved with the world: they're gone when it closes (`/lc help logo properties`).
 
 Keep event handlers short. For long work, a handler can EVENTQUEUE an event for another
 handler, and return at once (`/lc help world collision`).

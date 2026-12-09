@@ -45,7 +45,7 @@ teachers, parents playing along, and programmers curious about Logo.
 1. Install **Minecraft Java Edition 1.20.1** and **Forge** for 1.20.1 (47.x) from
    [files.minecraftforge.net](https://files.minecraftforge.net/). Run the Forge installer and
    choose "Install client".
-2. Download `logocraft-1.20.1-1.0.0.jar` from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/logocraft), Modrinth or this repo's Releases.
+2. Download `logocraft-1.20.1-1.1.0.jar` from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/logocraft), Modrinth or this repo's Releases.
    Download it only from those places.
 3. Put the jar in the `mods` folder of your Minecraft folder (create `mods` if it isn't there):
    - Windows: `%APPDATA%\.minecraft\mods`

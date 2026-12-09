@@ -13,6 +13,12 @@ is in [Commands](../reference/COMMANDS.md).
   OUTPUT (OP), STOP, MAKE, LOCAL, THING.
 - **Lists and words**: FIRST, LAST, BUTFIRST (BF), BUTLAST (BL), COUNT, EMPTY?, REVERSE,
   SENTENCE (SE), WORD, LIST, and the `?` predicates (WORD?, LIST?, NUMBER?, MEMBER?).
+- **List inputs in UCB order**, the list last: `ITEM 2 [a b c]`, `FPUT "a [b c]`,
+  `LPUT "c [a b]`, `MEMBER? "b [a b c]`, `REMOVE "b [a b c]`. (LogoCraft 1.0 put the list
+  first; that order now gives an error saying the list goes last.)
+- **Property lists**: PPROP, GPROP, REMPROP, PLIST. GPROP outputs `[]` when a property isn't
+  set; `(GPROP "ball "size 1)` gives a default instead. A list lasts until the world closes,
+  and reloading code keeps it. `(DICT PLIST "ball)` makes a DICT of one, for SAVEJSON.
 - **Characters**: `ASCII "A` gives 65 and `CHAR 65` gives A, for all of Unicode, emoji
   included: [ASCII and CHAR](../reference/ASCII_CHARCODE.md).
 - **Arithmetic**: `+ - * / ^`, SUM, DIFFERENCE, PRODUCT, QUOTIENT, REMAINDER, INT, ROUND, SQRT,
@@ -31,29 +37,6 @@ is in [Commands](../reference/COMMANDS.md).
 LogoCraft's help calls every primitive a command. In Logo terms, the ones that output a value
 (SUM, FIRST, LIST, IPUT) are operations; the ones run for what they do (FD, PRINT, MAKE) are
 commands. Procedures you write can be either: one with OUTPUT is an operation.
-
-### The list goes first
-
-ITEM, FPUT, LPUT and MEMBER? take the list first, then the item. UCB puts the list last.
-
-```logo
-PRINT ITEM [a b c] 2         ; b      (UCB: ITEM 2 [a b c])
-PRINT FPUT [b c] "a          ; a b c  (UCB: FPUT "a [b c])
-PRINT LPUT [a b] "c          ; a b c  (UCB: LPUT "c [a b])
-PRINT MEMBER? [a b c] "b     ; true   (UCB: MEMBER? "b [a b c])
-```
-
-The UCB order gives an error that says so: `ITEM: the list goes first: ITEM :list :n`.
-
-This order fits LogoCraft's method form, where the list comes before the dot:
-
-```logo
-MAKE "L [a b c]
-PRINT :L.ITEM 2              ; b
-PRINT :L.LPUT "d             ; a b c d
-```
-
-IPUT, a LogoCraft addition, works the same way: `IPUT [a b c] 2 "x` gives `a x c`.
 
 ### Words in quotes
 
@@ -195,23 +178,19 @@ The UCB names that LogoCraft does another way say what to use:
 | TYPE, SHOW (printing) | PRINT |
 | READWORD, READLIST, READCHAR | none; input comes from events |
 | DEFINE, TEXT, ERASE, PO, EDIT, SAVE | none; procedures are in books and `.logo` files |
-| PPROP, GPROP, REMPROP, PLIST | a DICT: PUT, GET, REMOVE |
-| ARRAY, SETITEM, MDITEM | lists; IPUT outputs a new list with one item replaced |
-| PICK | `ITEM :L (RANDOM 1 COUNT :L)` |
+| ARRAY, SETITEM, MDITEM | lists; `IPUT :n :list :value`, in SETITEM's order, outputs a new list with one item replaced |
+| PICK | `ITEM (RANDOM 1 COUNT :L) :L` |
 | ISEQ, RSEQ, COMBINE, BUTFIRSTS, GENSYM | none |
 | LOCALMAKE | LOCAL, then MAKE |
 | NAME, NAMEP | MAKE; no NAMEP |
 | LABEL | none (ACTIONBAR shows text on screen) |
 
-PROP, PROPSET, PROPLIST and PROPREMOVE aren't property lists: they store values on the Logo
-Engine itself, kept until the world closes.
-
-Mapping without MAP, by recursion (FPUT takes the list first):
+Mapping without MAP, by recursion:
 
 ```logo
 TO squares :nums
   IF EMPTY? :nums [ OUTPUT [] ]
-  OUTPUT FPUT (squares BF :nums) (FIRST :nums) * (FIRST :nums)
+  OUTPUT FPUT (FIRST :nums) * (FIRST :nums) squares BF :nums
 END
 
 PRINT squares [1 2 3]        ; 1 4 9
@@ -221,7 +200,7 @@ Or by building the list with FOREACH:
 
 ```logo
 MAKE "L []
-FOREACH :n [1 2 3] [ MAKE "L LPUT :L :n * :n ]
+FOREACH :n [1 2 3] [ MAKE "L LPUT :n * :n :L ]
 PRINT :L                     ; 1 4 9
 ```
 

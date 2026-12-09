@@ -8,11 +8,11 @@ In game: `/lc help` lists the groups, `/lc help world` a group's topics,
 
 ## Contents
 
-- **logo**: [boolean](#topic-logo-boolean), [flow](#topic-logo-flow), [lists](#topic-logo-lists), [math](#topic-logo-math), [strings](#topic-logo-strings), [variables](#topic-logo-variables)
-- **neologo**: [advanced](#topic-neologo-advanced), [conventions](#topic-neologo-conventions), [dictionary](#topic-neologo-dictionary), [extensions](#topic-neologo-extensions), [include](#topic-neologo-include), [methods](#topic-neologo-methods), [properties](#topic-neologo-properties), [vector](#topic-neologo-vector), [vectorops](#topic-neologo-vectorops)
+- **logo**: [boolean](#topic-logo-boolean), [flow](#topic-logo-flow), [lists](#topic-logo-lists), [math](#topic-logo-math), [properties](#topic-logo-properties), [strings](#topic-logo-strings), [variables](#topic-logo-variables)
+- **neologo**: [advanced](#topic-neologo-advanced), [conventions](#topic-neologo-conventions), [dictionary](#topic-neologo-dictionary), [extensions](#topic-neologo-extensions), [include](#topic-neologo-include), [methods](#topic-neologo-methods), [vector](#topic-neologo-vector), [vectorops](#topic-neologo-vectorops)
 - **turtle**: [alphablocks](#topic-turtle-alphablocks), [blocks](#topic-turtle-blocks), [clipboard](#topic-turtle-clipboard), [colors](#topic-turtle-colors), [drawing](#topic-turtle-drawing), [fill2d](#topic-turtle-fill2d), [movement](#topic-turtle-movement), [solids](#topic-turtle-solids), [turtle](#topic-turtle-turtle), [undo](#topic-turtle-undo)
 - **world**: [collision](#topic-world-collision), [commands](#topic-world-commands), [events](#topic-world-events), [hitdata](#topic-world-hitdata), [interaction](#topic-world-interaction), [markers](#topic-world-markers), [particlenames](#topic-world-particlenames), [particles](#topic-world-particles), [physics](#topic-world-physics), [placing](#topic-world-placing), [raycast](#topic-world-raycast), [redstone](#topic-world-redstone), [sound](#topic-world-sound), [spawn](#topic-world-spawn)
-- **Commands A-Z**: [ABS](#cmd-abs), [ACOS](#cmd-acos), [ACTIONBAR](#cmd-actionbar), [AIM_TO](#cmd-aim-to), [AND](#cmd-and), [ASCII](#cmd-ascii), [ASIN](#cmd-asin), [ATAN](#cmd-atan), [BACK](#cmd-back), [BLOCKAT](#cmd-blockat), [BLOCKBREAK](#cmd-blockbreak), [BLOCKPLACE](#cmd-blockplace), [BLOCKPOS](#cmd-blockpos), [BLOCKRAY](#cmd-blockray), [BUTFIRST](#cmd-butfirst), [BUTLAST](#cmd-butlast), [CHAR](#cmd-char), [CLIPCOPY](#cmd-clipcopy), [CLIPCUT](#cmd-clipcut), [CLIPEXPORT](#cmd-clipexport), [CLIPIMPORT](#cmd-clipimport), [CLIPPASTE](#cmd-clippaste), [CLIPREGION](#cmd-clipregion), [CLIPSHOW](#cmd-clipshow), [COS](#cmd-cos), [COUNT](#cmd-count), [DICT](#cmd-dict), [DICTP](#cmd-dictp), [DIEVALUE](#cmd-dievalue), [DISTANCE_TO](#cmd-distance-to), [DIVIDE](#cmd-divide), [DRAW_TO](#cmd-draw-to), [DRAWINFO](#cmd-drawinfo), [DRAWLAG](#cmd-drawlag), [DRAWMODE](#cmd-drawmode), [DRAWSAFE](#cmd-drawsafe), [DUMPCHAT](#cmd-dumpchat), [DUMPSCOPE](#cmd-dumpscope), [ELSE](#cmd-else), [EMPTYP](#cmd-emptyp), [END](#cmd-end), [EQUALP](#cmd-equalp), [EVENTLIST](#cmd-eventlist), [EVENTQUEUE](#cmd-eventqueue), [EVENTREMOVE](#cmd-eventremove), [FILL2D](#cmd-fill2d), [FIRST](#cmd-first), [FOR](#cmd-for), [FOREACH](#cmd-foreach), [FORMAT](#cmd-format), [FORMATTIME](#cmd-formattime), [FORWARD](#cmd-forward), [FPUT](#cmd-fput), [GET](#cmd-get), [GREATEREQUALP](#cmd-greaterequalp), [GREATERP](#cmd-greaterp), [HASKEYP](#cmd-haskeyp), [HEADING](#cmd-heading), [HEADING_TO](#cmd-heading-to), [HIDETURTLE](#cmd-hideturtle), [HOME](#cmd-home), [IF](#cmd-if), [IFFALSE](#cmd-iffalse), [IFTRUE](#cmd-iftrue), [INT](#cmd-int), [IPUT](#cmd-iput), [ITEM](#cmd-item), [KEYS](#cmd-keys), [LAST](#cmd-last), [LEFT](#cmd-left), [LESSEQUALP](#cmd-lessequalp), [LESSP](#cmd-lessp), [LIST](#cmd-list), [LISTOF](#cmd-listof), [LISTP](#cmd-listp), [LISTUNDO](#cmd-listundo), [LOAD](#cmd-load), [LOADJSON](#cmd-loadjson), [LOCAL](#cmd-local), [LPUT](#cmd-lput), [MAKE](#cmd-make), [MARKTURTLE](#cmd-markturtle), [MASKBLOCK](#cmd-maskblock), [MASKINFO](#cmd-maskinfo), [MASKMODE](#cmd-maskmode), [MEMBERP](#cmd-memberp), [MOBINFO](#cmd-mobinfo), [MOBLIST](#cmd-moblist), [MOBPOS](#cmd-mobpos), [MOBPROP](#cmd-mobprop), [MOBREMOVE](#cmd-mobremove), [MOBSETVELOCITY](#cmd-mobsetvelocity), [MOBSPAWN](#cmd-mobspawn), [MOBVELOCITY](#cmd-mobvelocity), [MOVE_TO](#cmd-move-to), [MULTIPLY](#cmd-multiply), [NOT](#cmd-not), [NOTEQUALP](#cmd-notequalp), [NUMBERP](#cmd-numberp), [ONEVENT](#cmd-onevent), [OR](#cmd-or), [OUTPUT](#cmd-output), [PING](#cmd-ping), [PING2D](#cmd-ping2d), [PING2DPLANE](#cmd-ping2dplane), [PINGINFO](#cmd-pinginfo), [PINGMAX](#cmd-pingmax), [PINGSTOP](#cmd-pingstop), [PITCH](#cmd-pitch), [PITCH_DOWN](#cmd-pitch-down), [PITCH_TO](#cmd-pitch-to), [PITCH_UP](#cmd-pitch-up), [PLAYSOUND](#cmd-playsound), [POPTURTLE](#cmd-popturtle), [POPUNDO](#cmd-popundo), [POS](#cmd-pos), [POS_AT](#cmd-pos-at), [POS_LERP](#cmd-pos-lerp), [POS_TRANSLATE](#cmd-pos-translate), [POS_X](#cmd-pos-x), [POS_Y](#cmd-pos-y), [POS_Z](#cmd-pos-z), [POWER](#cmd-power), [PRINT](#cmd-print), [PROP](#cmd-prop), [PROPLIST](#cmd-proplist), [PROPP](#cmd-propp), [PROPREMOVE](#cmd-propremove), [PROPSET](#cmd-propset), [PUSHTURTLE](#cmd-pushturtle), [PUSHUNDO](#cmd-pushundo), [PUT](#cmd-put), [QUOTIENT](#cmd-quotient), [RANDOM](#cmd-random), [REDSTONEPULSE](#cmd-redstonepulse), [REDSTONESET](#cmd-redstoneset), [REFLIST](#cmd-reflist), [REFPLACE](#cmd-refplace), [REMAINDER](#cmd-remainder), [REMOVE](#cmd-remove), [REPCOUNT](#cmd-repcount), [REPEAT](#cmd-repeat), [REVERSE](#cmd-reverse), [RIGHT](#cmd-right), [ROLL_LEFT](#cmd-roll-left), [ROLL_RIGHT](#cmd-roll-right), [ROLLDIE](#cmd-rolldie), [ROUND](#cmd-round), [SAVEJSON](#cmd-savejson), [SENSORP](#cmd-sensorp), [SENTENCE](#cmd-sentence), [SETCHATLEVEL](#cmd-setchatlevel), [SETHEADING](#cmd-setheading), [SETORIENT](#cmd-setorient), [SETPITCH](#cmd-setpitch), [SHOWTURTLE](#cmd-showturtle), [SIN](#cmd-sin), [SLEEP](#cmd-sleep), [SLIDE_BACKWARD](#cmd-slide-backward), [SLIDE_DOWN](#cmd-slide-down), [SLIDE_FORWARD](#cmd-slide-forward), [SLIDE_LEFT](#cmd-slide-left), [SLIDE_RIGHT](#cmd-slide-right), [SLIDE_TO](#cmd-slide-to), [SLIDE_UP](#cmd-slide-up), [SLIDEX](#cmd-slidex), [SLIDEY](#cmd-slidey), [SLIDEZ](#cmd-slidez), [SNAPTURTLE](#cmd-snapturtle), [SPAWNPARTICLE](#cmd-spawnparticle), [SQRT](#cmd-sqrt), [STOP](#cmd-stop), [SUBTRACT](#cmd-subtract), [SUM](#cmd-sum), [TAN](#cmd-tan), [TEST](#cmd-test), [THING](#cmd-thing), [TO](#cmd-to), [TRAIL_BLOCK](#cmd-trail-block), [TRAIL_BLOCK_COLOR](#cmd-trail-block-color), [TRAILALPHA](#cmd-trailalpha), [TRAILALPHASTYLE](#cmd-trailalphastyle), [TRAILOFF](#cmd-trailoff), [TRAILON](#cmd-trailon), [TURTLEBEAM](#cmd-turtlebeam), [TURTLECOLOR](#cmd-turtlecolor), [TURTLEINFO](#cmd-turtleinfo), [TURTLEMODE](#cmd-turtlemode), [TURTLENAME](#cmd-turtlename), [TURTLEPOS](#cmd-turtlepos), [UNDOALL](#cmd-undoall), [UNTIL](#cmd-until), [VALUES](#cmd-values), [VEC](#cmd-vec), [VEC_ADD](#cmd-vec-add), [VEC_ANGLE_BETWEEN](#cmd-vec-angle-between), [VEC_CROSS](#cmd-vec-cross), [VEC_DOMINANT_AXIS](#cmd-vec-dominant-axis), [VEC_DOT](#cmd-vec-dot), [VEC_DX](#cmd-vec-dx), [VEC_DY](#cmd-vec-dy), [VEC_DZ](#cmd-vec-dz), [VEC_FROM_ANGLES](#cmd-vec-from-angles), [VEC_FROM_HEADING](#cmd-vec-from-heading), [VEC_FROM_UP](#cmd-vec-from-up), [VEC_HEADING](#cmd-vec-heading), [VEC_LENGTH](#cmd-vec-length), [VEC_LERP](#cmd-vec-lerp), [VEC_MULTIPLY](#cmd-vec-multiply), [VEC_NEGATE](#cmd-vec-negate), [VEC_NORMALIZE](#cmd-vec-normalize), [VEC_PITCH](#cmd-vec-pitch), [VEC_SCALE](#cmd-vec-scale), [VEC_SUBTRACT](#cmd-vec-subtract), [VEC_TO](#cmd-vec-to), [VECTOR_TO](#cmd-vector-to), [WHILE](#cmd-while), [WORD](#cmd-word), [WORDP](#cmd-wordp), [WORLDTIME](#cmd-worldtime)
+- **Commands A-Z**: [ABS](#cmd-abs), [ACOS](#cmd-acos), [ACTIONBAR](#cmd-actionbar), [AIM_TO](#cmd-aim-to), [AND](#cmd-and), [ASCII](#cmd-ascii), [ASIN](#cmd-asin), [ATAN](#cmd-atan), [BACK](#cmd-back), [BLOCKAT](#cmd-blockat), [BLOCKBREAK](#cmd-blockbreak), [BLOCKPLACE](#cmd-blockplace), [BLOCKPOS](#cmd-blockpos), [BLOCKRAY](#cmd-blockray), [BUTFIRST](#cmd-butfirst), [BUTLAST](#cmd-butlast), [CHAR](#cmd-char), [CLIPCOPY](#cmd-clipcopy), [CLIPCUT](#cmd-clipcut), [CLIPEXPORT](#cmd-clipexport), [CLIPIMPORT](#cmd-clipimport), [CLIPPASTE](#cmd-clippaste), [CLIPREGION](#cmd-clipregion), [CLIPSHOW](#cmd-clipshow), [COS](#cmd-cos), [COUNT](#cmd-count), [DICT](#cmd-dict), [DICTP](#cmd-dictp), [DIEVALUE](#cmd-dievalue), [DISTANCE_TO](#cmd-distance-to), [DIVIDE](#cmd-divide), [DRAW_TO](#cmd-draw-to), [DRAWINFO](#cmd-drawinfo), [DRAWLAG](#cmd-drawlag), [DRAWMODE](#cmd-drawmode), [DRAWSAFE](#cmd-drawsafe), [DUMPCHAT](#cmd-dumpchat), [DUMPSCOPE](#cmd-dumpscope), [ELSE](#cmd-else), [EMPTYP](#cmd-emptyp), [END](#cmd-end), [EQUALP](#cmd-equalp), [EVENTLIST](#cmd-eventlist), [EVENTQUEUE](#cmd-eventqueue), [EVENTREMOVE](#cmd-eventremove), [FILL2D](#cmd-fill2d), [FIRST](#cmd-first), [FOR](#cmd-for), [FOREACH](#cmd-foreach), [FORMAT](#cmd-format), [FORMATTIME](#cmd-formattime), [FORWARD](#cmd-forward), [FPUT](#cmd-fput), [GET](#cmd-get), [GPROP](#cmd-gprop), [GREATEREQUALP](#cmd-greaterequalp), [GREATERP](#cmd-greaterp), [HASKEYP](#cmd-haskeyp), [HEADING](#cmd-heading), [HEADING_TO](#cmd-heading-to), [HIDETURTLE](#cmd-hideturtle), [HOME](#cmd-home), [IF](#cmd-if), [IFFALSE](#cmd-iffalse), [IFTRUE](#cmd-iftrue), [INT](#cmd-int), [IPUT](#cmd-iput), [ITEM](#cmd-item), [KEYS](#cmd-keys), [LAST](#cmd-last), [LEFT](#cmd-left), [LESSEQUALP](#cmd-lessequalp), [LESSP](#cmd-lessp), [LIST](#cmd-list), [LISTOF](#cmd-listof), [LISTP](#cmd-listp), [LISTUNDO](#cmd-listundo), [LOAD](#cmd-load), [LOADJSON](#cmd-loadjson), [LOCAL](#cmd-local), [LPUT](#cmd-lput), [MAKE](#cmd-make), [MARKTURTLE](#cmd-markturtle), [MASKBLOCK](#cmd-maskblock), [MASKINFO](#cmd-maskinfo), [MASKMODE](#cmd-maskmode), [MEMBERP](#cmd-memberp), [MOBINFO](#cmd-mobinfo), [MOBLIST](#cmd-moblist), [MOBPOS](#cmd-mobpos), [MOBPROP](#cmd-mobprop), [MOBREMOVE](#cmd-mobremove), [MOBSETVELOCITY](#cmd-mobsetvelocity), [MOBSPAWN](#cmd-mobspawn), [MOBVELOCITY](#cmd-mobvelocity), [MOVE_TO](#cmd-move-to), [MULTIPLY](#cmd-multiply), [NOT](#cmd-not), [NOTEQUALP](#cmd-notequalp), [NUMBERP](#cmd-numberp), [ONEVENT](#cmd-onevent), [OR](#cmd-or), [OUTPUT](#cmd-output), [PING](#cmd-ping), [PING2D](#cmd-ping2d), [PING2DPLANE](#cmd-ping2dplane), [PINGINFO](#cmd-pinginfo), [PINGMAX](#cmd-pingmax), [PINGSTOP](#cmd-pingstop), [PITCH](#cmd-pitch), [PITCH_DOWN](#cmd-pitch-down), [PITCH_TO](#cmd-pitch-to), [PITCH_UP](#cmd-pitch-up), [PLAYSOUND](#cmd-playsound), [PLIST](#cmd-plist), [POPTURTLE](#cmd-popturtle), [POPUNDO](#cmd-popundo), [POS](#cmd-pos), [POS_AT](#cmd-pos-at), [POS_LERP](#cmd-pos-lerp), [POS_TRANSLATE](#cmd-pos-translate), [POS_X](#cmd-pos-x), [POS_Y](#cmd-pos-y), [POS_Z](#cmd-pos-z), [POWER](#cmd-power), [PPROP](#cmd-pprop), [PRINT](#cmd-print), [PUSHTURTLE](#cmd-pushturtle), [PUSHUNDO](#cmd-pushundo), [PUT](#cmd-put), [QUOTIENT](#cmd-quotient), [RANDOM](#cmd-random), [REDSTONEPULSE](#cmd-redstonepulse), [REDSTONESET](#cmd-redstoneset), [REFLIST](#cmd-reflist), [REFPLACE](#cmd-refplace), [REMAINDER](#cmd-remainder), [REMOVE](#cmd-remove), [REMOVEKEY](#cmd-removekey), [REMPROP](#cmd-remprop), [REPCOUNT](#cmd-repcount), [REPEAT](#cmd-repeat), [REVERSE](#cmd-reverse), [RIGHT](#cmd-right), [ROLL_LEFT](#cmd-roll-left), [ROLL_RIGHT](#cmd-roll-right), [ROLLDIE](#cmd-rolldie), [ROUND](#cmd-round), [SAVEJSON](#cmd-savejson), [SENSORP](#cmd-sensorp), [SENTENCE](#cmd-sentence), [SETCHATLEVEL](#cmd-setchatlevel), [SETHEADING](#cmd-setheading), [SETORIENT](#cmd-setorient), [SETPITCH](#cmd-setpitch), [SHOWTURTLE](#cmd-showturtle), [SIN](#cmd-sin), [SLEEP](#cmd-sleep), [SLIDE_BACKWARD](#cmd-slide-backward), [SLIDE_DOWN](#cmd-slide-down), [SLIDE_FORWARD](#cmd-slide-forward), [SLIDE_LEFT](#cmd-slide-left), [SLIDE_RIGHT](#cmd-slide-right), [SLIDE_TO](#cmd-slide-to), [SLIDE_UP](#cmd-slide-up), [SLIDEX](#cmd-slidex), [SLIDEY](#cmd-slidey), [SLIDEZ](#cmd-slidez), [SNAPTURTLE](#cmd-snapturtle), [SPAWNPARTICLE](#cmd-spawnparticle), [SQRT](#cmd-sqrt), [STOP](#cmd-stop), [SUBTRACT](#cmd-subtract), [SUM](#cmd-sum), [TAN](#cmd-tan), [TEST](#cmd-test), [THING](#cmd-thing), [TO](#cmd-to), [TRAIL_BLOCK](#cmd-trail-block), [TRAIL_BLOCK_COLOR](#cmd-trail-block-color), [TRAILALPHA](#cmd-trailalpha), [TRAILALPHASTYLE](#cmd-trailalphastyle), [TRAILOFF](#cmd-trailoff), [TRAILON](#cmd-trailon), [TURTLEBEAM](#cmd-turtlebeam), [TURTLECOLOR](#cmd-turtlecolor), [TURTLEINFO](#cmd-turtleinfo), [TURTLEMODE](#cmd-turtlemode), [TURTLENAME](#cmd-turtlename), [TURTLEPOS](#cmd-turtlepos), [UNDOALL](#cmd-undoall), [UNTIL](#cmd-until), [VALUES](#cmd-values), [VEC](#cmd-vec), [VEC_ADD](#cmd-vec-add), [VEC_ANGLE_BETWEEN](#cmd-vec-angle-between), [VEC_CROSS](#cmd-vec-cross), [VEC_DOMINANT_AXIS](#cmd-vec-dominant-axis), [VEC_DOT](#cmd-vec-dot), [VEC_DX](#cmd-vec-dx), [VEC_DY](#cmd-vec-dy), [VEC_DZ](#cmd-vec-dz), [VEC_FROM_ANGLES](#cmd-vec-from-angles), [VEC_FROM_HEADING](#cmd-vec-from-heading), [VEC_FROM_UP](#cmd-vec-from-up), [VEC_HEADING](#cmd-vec-heading), [VEC_LENGTH](#cmd-vec-length), [VEC_LERP](#cmd-vec-lerp), [VEC_MULTIPLY](#cmd-vec-multiply), [VEC_NEGATE](#cmd-vec-negate), [VEC_NORMALIZE](#cmd-vec-normalize), [VEC_PITCH](#cmd-vec-pitch), [VEC_SCALE](#cmd-vec-scale), [VEC_SUBTRACT](#cmd-vec-subtract), [VEC_TO](#cmd-vec-to), [VECTOR_TO](#cmd-vector-to), [WHILE](#cmd-while), [WORD](#cmd-word), [WORDP](#cmd-wordp), [WORLDTIME](#cmd-worldtime)
 
 ## Topics
 
@@ -89,23 +89,27 @@ LISTOF :n :value           - :n copies of :value
 
 Ask:
 COUNT :list                - number of items
-MEMBER? :list :item        - TRUE if :item is in :list
+MEMBER? :item :list        - TRUE if :item is in :list
 EMPTY? :list  LIST? :list
 FIRST :list  LAST :list
-ITEM :list :n              - the :n-th item
+ITEM :n :list              - the :n-th item
 
 New list:
 REVERSE :list
 BUTFIRST | BF :list        - all but the first
 BUTLAST | BL :list         - all but the last
-FPUT :list :item           - :item added at the front
-LPUT :list :item           - :item added at the end
-IPUT :list :n :item        - :item replaces the :n-th
+FPUT :item :list           - :item added at the front
+LPUT :item :list           - :item added at the end
+IPUT :n :list :item        - :item replaces the :n-th
+REMOVE :item :list         - without :item
+
+As in UCB Logo, the list goes last.
+The method form puts it first: neologo methods
 
 SEE: neologo dictionary
 ```
 
-See: [neologo dictionary](#topic-neologo-dictionary)
+See: [neologo methods](#topic-neologo-methods), [neologo dictionary](#topic-neologo-dictionary)
 
 <a id="topic-logo-math"></a>
 
@@ -133,6 +137,32 @@ SEE: :pi in neologo extensions, neologo vector
 ```
 
 See: [neologo extensions](#topic-neologo-extensions), [neologo vector](#topic-neologo-vector)
+
+<a id="topic-logo-properties"></a>
+
+#### logo properties: Property Lists
+
+```text
+UCB Logo's property lists: values stored under
+a name, shared by every procedure in the engine.
+They last until the world closes, even when the
+code is loaded again (MAKE's globals don't).
+
+PPROP :name :prop :value  - set
+GPROP :name :prop         - get; [ ] if not set
+(GPROP :name :prop :default)     - or :default
+REMPROP :name :prop       - remove
+PLIST :name               - [ prop value ... ]
+/lc list props             - all of them
+
+To a DICT and JSON:
+  SAVEJSON (DICT PLIST "game) "game
+Back from one:
+  MAKE :d LOADJSON "game
+  FOREACH :k :d [ PPROP "game :k GET :d :k ]
+```
+
+See: [PPROP](#cmd-pprop), [GPROP](#cmd-gprop), [REMPROP](#cmd-remprop), [PLIST](#cmd-plist)
 
 <a id="topic-logo-strings"></a>
 
@@ -235,7 +265,7 @@ DICT, VEC and POS, next to words and lists
   see neologo dictionary, neologo vector
 
 Method syntax:
-:list.FPUT :item is the same as FPUT :list :item
+:list.FPUT :item is the same as FPUT :item :list
   all methods: neologo methods
 
 Enum inputs:
@@ -243,14 +273,14 @@ Settings with a few fixed choices start with a dot,
 e.g. DRAWMODE .fill, TC .red (Minecraft's names)
 
 Also:
-PROPs share values between procedures: neologo properties
+Property lists outlast reloads: logo properties
 INCLUDE brings in other files: neologo include
 Events run procedures when things happen: world events
 JSON files hold DICTs and LISTs: neologo advanced
 Text, time and :pi: neologo extensions
 ```
 
-See: [neologo dictionary](#topic-neologo-dictionary), [neologo vector](#topic-neologo-vector), [neologo methods](#topic-neologo-methods), [neologo properties](#topic-neologo-properties), [neologo include](#topic-neologo-include), [world events](#topic-world-events), [neologo advanced](#topic-neologo-advanced), [neologo extensions](#topic-neologo-extensions)
+See: [neologo dictionary](#topic-neologo-dictionary), [neologo vector](#topic-neologo-vector), [neologo methods](#topic-neologo-methods), [logo properties](#topic-logo-properties), [neologo include](#topic-neologo-include), [world events](#topic-world-events), [neologo advanced](#topic-neologo-advanced), [neologo extensions](#topic-neologo-extensions)
 
 <a id="topic-neologo-dictionary"></a>
 
@@ -274,7 +304,7 @@ DICT? :value  EMPTY? :dict
 
 New DICT:
 PUT :dict :key :value          - with the key set
-REMOVE :dict :key              - without the key
+REMOVEKEY :dict :key           - without the key
 
 Loops and files:
 FOREACH :key :dict [ body ]
@@ -339,10 +369,12 @@ or from another file.
 #### neologo methods: Method syntax
 
 ```text
-A command whose first input is a LIST, DICT, VEC
-or POS can follow that value, after a dot:
+A command that takes a LIST, DICT, VEC or POS
+can follow that value, after a dot:
   GET :player "name
   :player.GET "name
+  ITEM 2 :list
+  :list.ITEM 2
 
 LIST:
   .COUNT .FIRST .LAST .BF .BL .REVERSE .EMPTY? .LIST?
@@ -367,24 +399,6 @@ SEE: neologo conventions, neologo dictionary, neologo vector
 ```
 
 See: [neologo conventions](#topic-neologo-conventions), [neologo dictionary](#topic-neologo-dictionary), [neologo vector](#topic-neologo-vector)
-
-<a id="topic-neologo-properties"></a>
-
-#### neologo properties: Properties
-
-```text
-Values kept by the engine and shared by all its procedures.
-They last until the world closes; they aren't saved.
-
-PROPSET :key :value    - set
-PROP :key [ :default ]   - get; an error if missing and no default
-PROP? :key             - TRUE if it's set
-PROPREMOVE :key        - remove
-PROPLIST               - list them all
-  or /lc list props
-```
-
-See: [PROPSET](#cmd-propset), [PROP](#cmd-prop), [PROP?](#cmd-propp), [PROPREMOVE](#cmd-propremove), [PROPLIST](#cmd-proplist)
 
 <a id="topic-neologo-vector"></a>
 
@@ -1918,6 +1932,7 @@ USAGE:
 DICT [ :key1 :val1 ... ]
 :key1  Key (word)
 :val1  Value for that key; more pairs may follow
+or (DICT :list), a list of key, value pairs
 
 RETURNS:
 Dictionary (key-value map) from key-value pairs
@@ -1925,6 +1940,7 @@ Dictionary (key-value map) from key-value pairs
 EXAMPLES:
   MAKE "d DICT "x" 10 "y" 20
   PRINT GET :d "x"            ; 10
+  MAKE :d (DICT PLIST "ball)  ; a property list
 
 SEE: neologo dictionary, neologo methods
 ```
@@ -2541,19 +2557,19 @@ See: [BACK](#cmd-back), [SLIDE.FD](#cmd-slide-forward), [turtle movement](#topic
 
 ```text
 USAGE:
-FPUT :list :item
+FPUT :item :list
 or :list.FPUT :item  (neologo methods)
-:list  Existing list
 :item  Item to add
+:list  Existing list
 
 RETURNS:
 New list with item at front
 
 EXAMPLES:
-  PRINT FPUT [ 1 2 3 ] 0  ; [ 0 1 2 3 ]
+  PRINT FPUT 0 [ 1 2 3 ]  ; [ 0 1 2 3 ]
   MAKE :someList [ red blue ]
   PRINT :someList.FPUT "yellow" ; [ "yellow" "red" "blue" ]
-  PRINT FPUT [ b c ] "a" ; [ a b c ]
+  PRINT FPUT "a [ b c ] ; [ a b c ]
 
 SEE: logo lists
 ```
@@ -2585,6 +2601,33 @@ SEE: neologo dictionary
 ```
 
 See: [neologo methods](#topic-neologo-methods), [neologo dictionary](#topic-neologo-dictionary)
+
+<a id="cmd-gprop"></a>
+
+### GPROP - Get a property
+
+```text
+USAGE:
+GPROP :name :prop
+or (GPROP :name :prop :default)
+:name     The list's name
+:prop     The property
+:default  Value if it isn't set
+
+RETURNS:
+Its value; if it isn't set, :default, or the
+empty list [ ] as in UCB.
+
+EXAMPLES:
+  PPROP "ball "color "red
+  PRINT GPROP "ball "color     ; red
+  PRINT EMPTY? GPROP "ball "size  ; true
+  PRINT (GPROP "ball "size 1)  ; 1
+
+SEE: logo properties, PPROP
+```
+
+See: [logo properties](#topic-logo-properties), [PPROP](#cmd-pprop)
 
 <a id="cmd-greaterequalp"></a>
 
@@ -2835,10 +2878,10 @@ See: [logo math](#topic-logo-math)
 
 ```text
 USAGE:
-IPUT :list :index :value
+IPUT :index :list :value
 or :list.IPUT :index :value  (neologo methods)
-:list   Existing list
 :index  1-based position to replace
+:list   Existing list
 :value  New value to store at that position
 
 RETURNS:
@@ -2847,7 +2890,7 @@ New list with element at :index replaced by :value.
 
 EXAMPLES:
   MAKE :h LISTOF 5 0
-  PRINT IPUT :h 3 99           ; [ 0 0 99 0 0 ]
+  PRINT IPUT 3 :h 99           ; [ 0 0 99 0 0 ]
   PRINT :h.IPUT 1 "start"      ; [ start 0 0 0 0 ]
 
 SEE: logo lists
@@ -2861,17 +2904,17 @@ See: [neologo methods](#topic-neologo-methods), [logo lists](#topic-logo-lists)
 
 ```text
 USAGE:
-ITEM :list :index
+ITEM :index :list
 or :list.ITEM :index  (neologo methods)
-:list   List or word
 :index  1-based position
+:list   List or word
 
 RETURNS:
 Element at index
 
 EXAMPLES:
-  PRINT ITEM [ a b c ] 2  ; b
-  PRINT ITEM "hello" 3 ; l
+  PRINT ITEM 2 [ a b c ]  ; b
+  PRINT ITEM 3 "hello ; l
 
 SEE: logo lists
 ```
@@ -3153,17 +3196,17 @@ See: [MAKE](#cmd-make), [logo variables](#topic-logo-variables)
 
 ```text
 USAGE:
-LPUT :list :item
+LPUT :item :list
 or :list.LPUT :item  (neologo methods)
-:list  Existing list
 :item  Item to add
+:list  Existing list
 
 RETURNS:
 New list with item appended at end
 
 EXAMPLES:
-  PRINT LPUT [1 2 3] 4 ; [1 2 3 4]
-  PRINT LPUT [a b] "c" ; [a b c]
+  PRINT LPUT 4 [1 2 3] ; [1 2 3 4]
+  PRINT LPUT "c [a b] ; [a b c]
 
 SEE: logo lists
 ```
@@ -3293,17 +3336,17 @@ See: [MASKBLOCK](#cmd-maskblock), [turtle solids](#topic-turtle-solids)
 
 ```text
 USAGE:
-MEMBERP :list :item
+MEMBERP :item :list
 or :list.MEMBER? :item  (neologo methods)
-:list  List to search
 :item  Item to find
+:list  List to search
 
 RETURNS:
 Boolean true if item exists in list
 
 EXAMPLES:
-  PRINT MEMBERP [ 1 2 3 ] 2    ; true
-  PRINT MEMBER? [ a b c ] "x"  ; false
+  PRINT MEMBERP 2 [ 1 2 3 ]    ; true
+  PRINT MEMBER? "x [ a b c ]   ; false
 
 SEE: logo lists
 ```
@@ -3956,6 +3999,30 @@ SEE: world sound
 
 See: [world sound](#topic-world-sound)
 
+<a id="cmd-plist"></a>
+
+### PLIST - A whole property list
+
+```text
+USAGE:
+PLIST :name
+:name  The list's name
+
+RETURNS:
+A list of property, value, property, value ...
+in the order they were set; [ ] if none.
+
+EXAMPLES:
+  PPROP "ball "color "red
+  PPROP "ball "size 3
+  PRINT PLIST "ball            ; color red size 3
+  MAKE :d (DICT PLIST "ball)   ; as a DICT
+
+SEE: logo properties, DICT
+```
+
+See: [logo properties](#topic-logo-properties), [DICT](#cmd-dict)
+
 <a id="cmd-popturtle"></a>
 
 ### POPTURTLE / POPT - Restore the turtle
@@ -4159,6 +4226,32 @@ SEE: logo math
 
 See: [logo math](#topic-logo-math)
 
+<a id="cmd-pprop"></a>
+
+### PPROP - Set a property on a property list
+
+```text
+USAGE:
+PPROP :name :prop :value
+:name   The list's name, a word
+:prop   The property, a word
+:value  Any value
+
+ACTION:
+Sets :prop on the list :name, as in UCB Logo.
+Every procedure in the engine sees it, and it
+lasts until the world closes, even when the
+code is loaded again (MAKE's globals aren't).
+
+EXAMPLES:
+  PPROP "ball "color "red
+  PRINT GPROP "ball "color     ; red
+
+SEE: logo properties, GPROP, PLIST
+```
+
+See: [logo properties](#topic-logo-properties), [GPROP](#cmd-gprop), [PLIST](#cmd-plist)
+
 <a id="cmd-print"></a>
 
 ### PRINT / PR - Print message to chat
@@ -4199,96 +4292,6 @@ SEE: SETCHATLEVEL, world commands
 ```
 
 See: [SETCHATLEVEL](#cmd-setchatlevel), [world commands](#topic-world-commands)
-
-<a id="cmd-prop"></a>
-
-### PROP - Get engine property value
-
-```text
-USAGE:
-PROP :name [ :default ]
-:name     Property name (without :)
-:default  (Opt) Value if property doesn't exist
-
-RETURNS:
-The property's value, or :default if it isn't set.
-An error if it isn't set and there's no :default.
-
-SEE: neologo properties
-```
-
-See: [neologo properties](#topic-neologo-properties)
-
-<a id="cmd-proplist"></a>
-
-### PROPLIST - List all engine properties
-
-```text
-USAGE:
-PROPLIST
-
-ACTION:
-Lists the engine's properties in chat.
-
-EXAMPLES:
-  /lc @engine PROPLIST               ; Show all properties
-
-SEE: neologo properties
-```
-
-See: [neologo properties](#topic-neologo-properties)
-
-<a id="cmd-propp"></a>
-
-### PROPP / PROP? - Check if property exists
-
-```text
-USAGE:
-PROPP | PROP? :name
-:name  Property name to check
-
-RETURNS:
-Boolean TRUE if property is defined on engine.
-
-SEE: neologo properties
-```
-
-See: [neologo properties](#topic-neologo-properties)
-
-<a id="cmd-propremove"></a>
-
-### PROPREMOVE - Remove engine property
-
-```text
-USAGE:
-PROPREMOVE :name
-:name  Property name to remove
-
-ACTION:
-Removes a PROP. An error if there isn't one.
-
-SEE: neologo properties
-```
-
-See: [neologo properties](#topic-neologo-properties)
-
-<a id="cmd-propset"></a>
-
-### PROPSET - Set engine property value
-
-```text
-USAGE:
-PROPSET :name :value
-:name   Property name
-:value  Value to store
-
-ACTION:
-Stores :value on the engine, for all its procedures.
-
-SEE: neologo properties
-```
-
-See: [neologo properties](#topic-neologo-properties)
 
 <a id="cmd-pushturtle"></a>
 
@@ -4468,7 +4471,7 @@ A checkpoint lasts until the world stops or UNDOALL.
 
 EXAMPLES:
   PRINT REFLIST
-  PRINT MEMBERP REFLIST .sensor "gate
+  PRINT MEMBERP "gate REFLIST .sensor
 
 SEE: REFPLACE, world markers, world redstone
 ```
@@ -4540,11 +4543,38 @@ See: [logo math](#topic-logo-math)
 
 <a id="cmd-remove"></a>
 
-### REMOVE / REMOVEKEY - Remove a key
+### REMOVE - Remove an item from a list
 
 ```text
 USAGE:
-REMOVE :dict :key
+REMOVE :thing :list
+:thing  Item to remove
+:list   List or word
+
+RETURNS:
+A new list without any item equal to :thing,
+or the word without that character, as in UCB.
+The original doesn't change.
+
+EXAMPLES:
+  PRINT REMOVE "b [a b c b]    ; a c
+  PRINT REMOVE "l "hello       ; heo
+
+NOTES:
+To remove a key from a DICT, see REMOVEKEY.
+
+SEE: logo lists
+```
+
+See: [REMOVEKEY](#cmd-removekey), [logo lists](#topic-logo-lists)
+
+<a id="cmd-removekey"></a>
+
+### REMOVEKEY - Remove a key
+
+```text
+USAGE:
+REMOVEKEY :dict :key
 or :dict.REMOVE :key  (neologo methods)
 :dict  Dictionary
 :key   Key to remove
@@ -4557,6 +4587,30 @@ SEE: neologo dictionary
 ```
 
 See: [neologo methods](#topic-neologo-methods), [neologo dictionary](#topic-neologo-dictionary)
+
+<a id="cmd-remprop"></a>
+
+### REMPROP - Remove a property
+
+```text
+USAGE:
+REMPROP :name :prop
+:name  The list's name
+:prop  The property
+
+ACTION:
+Removes :prop from the list :name. Nothing
+happens if it isn't set.
+
+EXAMPLES:
+  PPROP "ball "color "red
+  REMPROP "ball "color
+  PRINT PLIST "ball            ; (empty)
+
+SEE: logo properties, PPROP
+```
+
+See: [logo properties](#topic-logo-properties), [PPROP](#cmd-pprop)
 
 <a id="cmd-repcount"></a>
 
